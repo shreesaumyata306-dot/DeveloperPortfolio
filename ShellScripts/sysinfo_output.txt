@@ -1,0 +1,22 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Saumyata Shree
+Roll Number: 2601730370
+Date: Fri Dec  4 14:18:53 UTC 2026
+
+---------- CPU INFORMATION ----------
+CPU(s):                                  12
+Model name:                              13th Gen Intel(R) Core(TM) i5-1334U
+
+---------- MEMORY INFORMATION ----------
+Total Memory: 7.6Gi
+Used Memory: 533Mi
+
+---------- TOP 3 CPU PROCESSES ----------
+    PID COMMAND         %CPU
+   1357 sysinfo.sh       7.1
+     86 systemd-udevd    0.2
+   1350 (udev-worker)    0.1
+
+Report generated successfully.
